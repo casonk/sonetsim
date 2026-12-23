@@ -4,6 +4,9 @@ All notable changes to `sonetsim` are documented here.
 
 ## Unreleased
 
+### Changed
+- CI: jobs are skipped when a change cannot affect them (rules in `ci.yml`).
+
 - Build the PyPI distribution with the reusable `python-build.yml`; the upload stays in a caller-local `pypi` job so trusted publishing works, and the release can also be started by hand.
 
 - Added the portfolio-standard governance, continuity, and contributor baseline files.
